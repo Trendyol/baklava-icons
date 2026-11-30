@@ -10,4 +10,5 @@ permissions:
 
 jobs:
   chromatic:
-    uses: trendyol/baklava-icons/.github/workflows/publish-chromatic.yml@main
+    uses: ./.github/workflows/publish-chromatic.yml
+    secrets: inherit
